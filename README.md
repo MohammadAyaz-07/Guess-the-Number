@@ -51,7 +51,7 @@ python guess_the_number.py
 
 Ayaz
 A passionate Python learner building small projects daily to master programming fundamentals.
-Follow my progress here 👉 [Your GitHub Profile Link]
+Follow my progress here 👉 https://github.com/MohammadAyaz-07
 
 
 ---
